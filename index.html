@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduHire - Hire Expert Teachers</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span>Edu</span>Hire
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#teachers">Teachers</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="animate-on-scroll">Find Expert Teachers for Your Learning Journey</h1>
+                <p class="animate-on-scroll">Hire professional instructors in Web Development, MS Office, and Graphic Design</p>
+                <div class="cta-buttons animate-on-scroll">
+                    <a href="#contact" class="btn btn-primary">Hire a Teacher</a>
+                    <a href="#services" class="btn btn-secondary">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-image animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Teacher and Student">
+            </div>
+        </div>
+    </section>
+
+    <!-- Teacher Slider Section -->
+    <section id="teacher-slider" class="teacher-slider">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="animate-on-scroll">Our Expert Instructors</h2>
+                <p class="animate-on-scroll">Learn from the best in their respective fields</p>
+            </div>
+            <div class="home-slider animate-on-scroll">
+                <div class="home-slide active">
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Sir Hamza">
+                        </div>
+                        <div class="slide-text">
+                            <h3>Sir Hamza</h3>
+                            <p class="slide-title">Full Stack Developer</p>
+                            <p class="slide-description">Specialized in modern web technologies with a passion for creating responsive, user-friendly websites and applications. Join Sir Hamza's classes to master the art of web development.</p>
+                            <a href="#contact" class="btn btn-primary">Hire Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="home-slide">
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Sir Jamshed Raza">
+                        </div>
+                        <div class="slide-text">
+                            <h3>Sir Jamshed Raza</h3>
+                            <p class="slide-title">MS/Excel King</p>
+                            <p class="slide-description">Transform your data management skills with Sir Jamshed's expert guidance. Learn advanced Excel formulas, pivot tables, macros, and data analysis techniques that will boost your productivity.</p>
+                            <a href="#contact" class="btn btn-primary">Hire Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="home-slide">
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="https://randomuser.me/api/portraits/men/36.jpg" alt="Sir Razaq">
+                        </div>
+                        <div class="slide-text">
+                            <h3>Sir Razaq</h3>
+                            <p class="slide-title">Graphics Design Expert</p>
+                            <p class="slide-description">Unleash your creative potential with Sir Razaq's design expertise. From logo creation to complete brand identity systems, learn practical skills that will help you stand out in the competitive design market.</p>
+                            <a href="#contact" class="btn btn-primary">Hire Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="home-slider-controls">
+                    <button class="prev-home-slide"><i class="fas fa-chevron-left"></i></button>
+                    <div class="home-slide-indicators">
+                        <span class="home-indicator active"></span>
+                        <span class="home-indicator"></span>
+                        <span class="home-indicator"></span>
+                    </div>
+                    <button class="next-home-slide"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="animate-on-scroll">Our Teaching Services</h2>
+                <p class="animate-on-scroll">Specialized instructors available for all your learning needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Learn HTML, CSS, JavaScript, React, Node.js and more from experienced developers.</p>
+                    <ul class="service-features">
+                        <li>Front-end & Back-end</li>
+                        <li>Responsive Design</li>
+                        <li>Modern Frameworks</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Hire Teacher</a>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-file-word"></i>
+                    </div>
+                    <h3>MS Office</h3>
+                    <p>Master Excel, Word, PowerPoint and other Microsoft tools with certified instructors.</p>
+                    <ul class="service-features">
+                        <li>Advanced Excel Functions</li>
+                        <li>Professional Presentations</li>
+                        <li>Document Management</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Hire Teacher</a>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Learn design principles and tools like Photoshop, Illustrator and more.</p>
+                    <ul class="service-features">
+                        <li>UI/UX Design</li>
+                        <li>Brand Identity</li>
+                        <li>Digital Illustration</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Hire Teacher</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Teachers -->
+    <section id="teachers" class="teachers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="animate-on-scroll">Meet Our Expert Teachers</h2>
+                <p class="animate-on-scroll">Highly qualified professionals ready to share their knowledge</p>
+            </div>
+            <div class="teachers-grid">
+                <div class="teacher-card animate-on-scroll">
+                    <div class="teacher-image">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Web Development Teacher">
+                    </div>
+                    <h3>Sir Hamza</h3>
+                    <p class="teacher-title">Full Stack Developer</p>
+                    <p class="teacher-description">10+ years of experience in full-stack development and teaching advanced web technologies.</p>
+                    <div class="teacher-skills">
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                    </div>
+                    <a href="#contact" class="btn btn-outline">Hire Sir Hamza</a>
+                </div>
+
+                <div class="teacher-card animate-on-scroll">
+                    <div class="teacher-image">
+                        <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="MS Office Teacher">
+                    </div>
+                    <h3>Sir Jamshed Raza</h3>
+                    <p class="teacher-title">MS/Excel King</p>
+                    <p class="teacher-description">Microsoft certified trainer with expertise in Excel, Word, and PowerPoint for business applications.</p>
+                    <div class="teacher-skills">
+                        <span>Excel</span>
+                        <span>Word</span>
+                        <span>PowerPoint</span>
+                    </div>
+                    <a href="#contact" class="btn btn-outline">Hire Sir Jamshed</a>
+                </div>
+
+                <div class="teacher-card animate-on-scroll">
+                    <div class="teacher-image">
+                        <img src="https://randomuser.me/api/portraits/men/36.jpg" alt="Graphic Design Teacher">
+                    </div>
+                    <h3>Sir Razaq</h3>
+                    <p class="teacher-title">Graphics Design Expert</p>
+                    <p class="teacher-description">Award-winning designer with 7+ years teaching experience in digital design and illustration.</p>
+                    <div class="teacher-skills">
+                        <span>Photoshop</span>
+                        <span>Illustrator</span>
+                        <span>UI/UX</span>
+                    </div>
+                    <a href="#contact" class="btn btn-outline">Hire Sir Razaq</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="animate-on-scroll">What Our Students Say</h2>
+                <p class="animate-on-scroll">Success stories from those who hired our teachers</p>
+            </div>
+            <div class="testimonial-slider animate-on-scroll">
+                <div class="testimonial-slide active">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"After just 2 months with Sir Hamza, I was able to build my own portfolio website and land my first web development job. His teaching style is clear and practical."</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/42.jpg" alt="Testimonial Author">
+                            <div class="author-details">
+                                <h4>Michael Brown</h4>
+                                <p>Junior Web Developer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"Sir Jamshed's Excel courses changed the way I work. I now save hours every week using the automation techniques he taught me. Highly recommended for any office professional!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/24.jpg" alt="Testimonial Author">
+                            <div class="author-details">
+                                <h4>Jennifer Lee</h4>
+                                <p>Financial Analyst</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"Sir Razaq helped me understand design principles in a way no YouTube tutorial ever could. His personalized feedback was invaluable for improving my design skills."</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Testimonial Author">
+                            <div class="author-details">
+                                <h4>Thomas Parker</h4>
+                                <p>Freelance Designer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="prev-slide"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slide-indicators">
+                        <span class="indicator active"></span>
+                        <span class="indicator"></span>
+                        <span class="indicator"></span>
+                    </div>
+                    <button class="next-slide"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="animate-on-scroll">Hire a Teacher Today</h2>
+                <p class="animate-on-scroll">Fill out the form below and we'll connect you with the perfect instructor</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-form animate-on-scroll">
+                    <form id="teacher-request-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject of Interest</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="webdev">Web Development (Sir Hamza)</option>
+                                <option value="msoffice">MS Office (Sir Jamshed Raza)</option>
+                                <option value="graphicdesign">Graphic Design (Sir Razaq)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Additional Requirements</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit Request</button>
+                    </form>
+                </div>
+                <div class="contact-info animate-on-scroll">
+                    <h3>Other Ways to Connect</h3>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>info@eduhire.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>123 Education Lane, Learning City</p>
+                    </div>
+                    <div class="social-media">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <span>Edu</span>Hire
+                    </div>
+                    <p>Connecting learners with expert teachers</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#teachers">Teachers</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Subjects</h4>
+                        <ul>
+                            <li><a href="#services">Web Development</a></li>
+                            <li><a href="#services">MS Office</a></li>
+                            <li><a href="#services">Graphic Design</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 EduHire. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
